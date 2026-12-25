@@ -1,0 +1,1264 @@
+{
+ "runs": [
+  {
+   "run": "scripted-solution/backoff-cap",
+   "calls": [
+    {
+     "prompt": 1922,
+     "reply": 28,
+     "tool_ms": 6.8
+    },
+    {
+     "prompt": 1980,
+     "reply": 24,
+     "tool_ms": 13.5
+    },
+    {
+     "prompt": 2080,
+     "reply": 41,
+     "tool_ms": 3.6
+    },
+    {
+     "prompt": 2485,
+     "reply": 54,
+     "tool_ms": 1.7
+    },
+    {
+     "prompt": 2614,
+     "reply": 34,
+     "tool_ms": 1748.1
+    },
+    {
+     "prompt": 2685,
+     "reply": 41,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/bisect-last-element",
+   "calls": [
+    {
+     "prompt": 1905,
+     "reply": 28,
+     "tool_ms": 5.8
+    },
+    {
+     "prompt": 1962,
+     "reply": 25,
+     "tool_ms": 10.4
+    },
+    {
+     "prompt": 2029,
+     "reply": 40,
+     "tool_ms": 19.3
+    },
+    {
+     "prompt": 2371,
+     "reply": 44,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2506,
+     "reply": 34,
+     "tool_ms": 1851.5
+    },
+    {
+     "prompt": 2577,
+     "reply": 55,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/cart-shared-default",
+   "calls": [
+    {
+     "prompt": 1907,
+     "reply": 28,
+     "tool_ms": 6.7
+    },
+    {
+     "prompt": 1963,
+     "reply": 25,
+     "tool_ms": 9.8
+    },
+    {
+     "prompt": 2018,
+     "reply": 38,
+     "tool_ms": 1.7
+    },
+    {
+     "prompt": 2404,
+     "reply": 94,
+     "tool_ms": 2.8
+    },
+    {
+     "prompt": 2612,
+     "reply": 34,
+     "tool_ms": 1803.7
+    },
+    {
+     "prompt": 2683,
+     "reply": 56,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/config-deep-merge",
+   "calls": [
+    {
+     "prompt": 1920,
+     "reply": 28,
+     "tool_ms": 2.1
+    },
+    {
+     "prompt": 1977,
+     "reply": 24,
+     "tool_ms": 7.3
+    },
+    {
+     "prompt": 2042,
+     "reply": 40,
+     "tool_ms": 4.8
+    },
+    {
+     "prompt": 2450,
+     "reply": 84,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2640,
+     "reply": 34,
+     "tool_ms": 1816.4
+    },
+    {
+     "prompt": 2711,
+     "reply": 57,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/csv-doubled-quotes",
+   "calls": [
+    {
+     "prompt": 1922,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1979,
+     "reply": 24,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2068,
+     "reply": 39,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2578,
+     "reply": 88,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2788,
+     "reply": 34,
+     "tool_ms": 1861.1
+    },
+    {
+     "prompt": 2859,
+     "reply": 61,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/duration-compound",
+   "calls": [
+    {
+     "prompt": 1925,
+     "reply": 28,
+     "tool_ms": 0.8
+    },
+    {
+     "prompt": 1983,
+     "reply": 27,
+     "tool_ms": 2.3
+    },
+    {
+     "prompt": 2049,
+     "reply": 41,
+     "tool_ms": 4.0
+    },
+    {
+     "prompt": 2559,
+     "reply": 126,
+     "tool_ms": 4.0
+    },
+    {
+     "prompt": 2827,
+     "reply": 34,
+     "tool_ms": 1852.5
+    },
+    {
+     "prompt": 2898,
+     "reply": 60,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/intervals-touching",
+   "calls": [
+    {
+     "prompt": 1924,
+     "reply": 28,
+     "tool_ms": 6.2
+    },
+    {
+     "prompt": 1981,
+     "reply": 24,
+     "tool_ms": 1.6
+    },
+    {
+     "prompt": 2051,
+     "reply": 40,
+     "tool_ms": 0.6
+    },
+    {
+     "prompt": 2481,
+     "reply": 56,
+     "tool_ms": 0.9
+    },
+    {
+     "prompt": 2637,
+     "reply": 34,
+     "tool_ms": 1934.5
+    },
+    {
+     "prompt": 2708,
+     "reply": 57,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/lru-recency",
+   "calls": [
+    {
+     "prompt": 1908,
+     "reply": 28,
+     "tool_ms": 4.2
+    },
+    {
+     "prompt": 1964,
+     "reply": 24,
+     "tool_ms": 1.1
+    },
+    {
+     "prompt": 2026,
+     "reply": 39,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2587,
+     "reply": 57,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2709,
+     "reply": 34,
+     "tool_ms": 1854.5
+    },
+    {
+     "prompt": 2780,
+     "reply": 45,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/median-even-sample",
+   "calls": [
+    {
+     "prompt": 1910,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1968,
+     "reply": 25,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2033,
+     "reply": 41,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2435,
+     "reply": 79,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2616,
+     "reply": 34,
+     "tool_ms": 2168.8
+    },
+    {
+     "prompt": 2687,
+     "reply": 52,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/paginate-last-page",
+   "calls": [
+    {
+     "prompt": 1920,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1976,
+     "reply": 26,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2044,
+     "reply": 39,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2475,
+     "reply": 51,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2597,
+     "reply": 34,
+     "tool_ms": 2231.0
+    },
+    {
+     "prompt": 2668,
+     "reply": 47,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/slugify-separators",
+   "calls": [
+    {
+     "prompt": 1923,
+     "reply": 28,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 1979,
+     "reply": 25,
+     "tool_ms": 1.7
+    },
+    {
+     "prompt": 2040,
+     "reply": 39,
+     "tool_ms": 0.6
+    },
+    {
+     "prompt": 2395,
+     "reply": 71,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2563,
+     "reply": 34,
+     "tool_ms": 2267.9
+    },
+    {
+     "prompt": 2634,
+     "reply": 63,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "scripted-solution/version-numeric-compare",
+   "calls": [
+    {
+     "prompt": 1921,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1979,
+     "reply": 25,
+     "tool_ms": 0.9
+    },
+    {
+     "prompt": 2042,
+     "reply": 41,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2538,
+     "reply": 48,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2663,
+     "reply": 34,
+     "tool_ms": 2239.3
+    },
+    {
+     "prompt": 2734,
+     "reply": 49,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/backoff-cap",
+   "calls": [
+    {
+     "prompt": 1922,
+     "reply": 28,
+     "tool_ms": 7.5
+    },
+    {
+     "prompt": 1980,
+     "reply": 24,
+     "tool_ms": 8.8
+    },
+    {
+     "prompt": 2080,
+     "reply": 41,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2485,
+     "reply": 55,
+     "tool_ms": 1.9
+    },
+    {
+     "prompt": 2615,
+     "reply": 9,
+     "tool_ms": 2810.0
+    },
+    {
+     "prompt": 3041,
+     "reply": 65,
+     "tool_ms": 1.3
+    },
+    {
+     "prompt": 3185,
+     "reply": 34,
+     "tool_ms": 4194.6
+    },
+    {
+     "prompt": 3256,
+     "reply": 41,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/bisect-last-element",
+   "calls": [
+    {
+     "prompt": 1905,
+     "reply": 28,
+     "tool_ms": 4.3
+    },
+    {
+     "prompt": 1962,
+     "reply": 25,
+     "tool_ms": 13.1
+    },
+    {
+     "prompt": 2029,
+     "reply": 40,
+     "tool_ms": 9.9
+    },
+    {
+     "prompt": 2371,
+     "reply": 51,
+     "tool_ms": 0.9
+    },
+    {
+     "prompt": 2519,
+     "reply": 9,
+     "tool_ms": 2128.3
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/cart-shared-default",
+   "calls": [
+    {
+     "prompt": 1907,
+     "reply": 28,
+     "tool_ms": 5.0
+    },
+    {
+     "prompt": 1963,
+     "reply": 25,
+     "tool_ms": 22.6
+    },
+    {
+     "prompt": 2018,
+     "reply": 38,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2404,
+     "reply": 93,
+     "tool_ms": 3.1
+    },
+    {
+     "prompt": 2609,
+     "reply": 9,
+     "tool_ms": 2113.6
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/config-deep-merge",
+   "calls": [
+    {
+     "prompt": 1920,
+     "reply": 28,
+     "tool_ms": 3.1
+    },
+    {
+     "prompt": 1977,
+     "reply": 24,
+     "tool_ms": 15.1
+    },
+    {
+     "prompt": 2042,
+     "reply": 40,
+     "tool_ms": 0.6
+    },
+    {
+     "prompt": 2450,
+     "reply": 81,
+     "tool_ms": 0.6
+    },
+    {
+     "prompt": 2633,
+     "reply": 9,
+     "tool_ms": 2179.7
+    },
+    {
+     "prompt": 2946,
+     "reply": 63,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 3106,
+     "reply": 34,
+     "tool_ms": 4559.8
+    },
+    {
+     "prompt": 3177,
+     "reply": 57,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/csv-doubled-quotes",
+   "calls": [
+    {
+     "prompt": 1922,
+     "reply": 28,
+     "tool_ms": 0.6
+    },
+    {
+     "prompt": 1979,
+     "reply": 24,
+     "tool_ms": 1.3
+    },
+    {
+     "prompt": 2068,
+     "reply": 39,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2578,
+     "reply": 61,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2718,
+     "reply": 9,
+     "tool_ms": 2888.1
+    },
+    {
+     "prompt": 2983,
+     "reply": 103,
+     "tool_ms": 1.1
+    },
+    {
+     "prompt": 3216,
+     "reply": 34,
+     "tool_ms": 1943.7
+    },
+    {
+     "prompt": 3287,
+     "reply": 61,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/duration-compound",
+   "calls": [
+    {
+     "prompt": 1925,
+     "reply": 28,
+     "tool_ms": 0.6
+    },
+    {
+     "prompt": 1983,
+     "reply": 27,
+     "tool_ms": 1.6
+    },
+    {
+     "prompt": 2049,
+     "reply": 41,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2559,
+     "reply": 124,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2822,
+     "reply": 9,
+     "tool_ms": 2806.9
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/intervals-touching",
+   "calls": [
+    {
+     "prompt": 1924,
+     "reply": 28,
+     "tool_ms": 1.1
+    },
+    {
+     "prompt": 1981,
+     "reply": 24,
+     "tool_ms": 2.4
+    },
+    {
+     "prompt": 2051,
+     "reply": 40,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2481,
+     "reply": 58,
+     "tool_ms": 0.8
+    },
+    {
+     "prompt": 2640,
+     "reply": 9,
+     "tool_ms": 1972.7
+    },
+    {
+     "prompt": 2914,
+     "reply": 64,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 3079,
+     "reply": 34,
+     "tool_ms": 1873.6
+    },
+    {
+     "prompt": 3150,
+     "reply": 57,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/lru-recency",
+   "calls": [
+    {
+     "prompt": 1908,
+     "reply": 28,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 1964,
+     "reply": 24,
+     "tool_ms": 1.2
+    },
+    {
+     "prompt": 2026,
+     "reply": 39,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2587,
+     "reply": 56,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2723,
+     "reply": 9,
+     "tool_ms": 2035.7
+    },
+    {
+     "prompt": 3007,
+     "reply": 71,
+     "tool_ms": 1.1
+    },
+    {
+     "prompt": 3168,
+     "reply": 34,
+     "tool_ms": 1976.6
+    },
+    {
+     "prompt": 3239,
+     "reply": 45,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/median-even-sample",
+   "calls": [
+    {
+     "prompt": 1910,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1968,
+     "reply": 25,
+     "tool_ms": 1.4
+    },
+    {
+     "prompt": 2033,
+     "reply": 41,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2435,
+     "reply": 66,
+     "tool_ms": 1.4
+    },
+    {
+     "prompt": 2589,
+     "reply": 9,
+     "tool_ms": 1928.5
+    },
+    {
+     "prompt": 2969,
+     "reply": 98,
+     "tool_ms": 1.1
+    },
+    {
+     "prompt": 3145,
+     "reply": 34,
+     "tool_ms": 1704.7
+    },
+    {
+     "prompt": 3216,
+     "reply": 52,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/paginate-last-page",
+   "calls": [
+    {
+     "prompt": 1920,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1976,
+     "reply": 26,
+     "tool_ms": 2.6
+    },
+    {
+     "prompt": 2044,
+     "reply": 39,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2475,
+     "reply": 52,
+     "tool_ms": 0.8
+    },
+    {
+     "prompt": 2598,
+     "reply": 9,
+     "tool_ms": 1981.7
+    },
+    {
+     "prompt": 2910,
+     "reply": 59,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 3041,
+     "reply": 34,
+     "tool_ms": 1880.2
+    },
+    {
+     "prompt": 3112,
+     "reply": 47,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/slugify-separators",
+   "calls": [
+    {
+     "prompt": 1923,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1979,
+     "reply": 25,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2040,
+     "reply": 39,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2395,
+     "reply": 57,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2545,
+     "reply": 9,
+     "tool_ms": 1852.7
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-on/version-numeric-compare",
+   "calls": [
+    {
+     "prompt": 1921,
+     "reply": 28,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 1979,
+     "reply": 25,
+     "tool_ms": 1.2
+    },
+    {
+     "prompt": 2042,
+     "reply": 41,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2538,
+     "reply": 50,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2666,
+     "reply": 9,
+     "tool_ms": 1954.7
+    },
+    {
+     "prompt": 3030,
+     "reply": 62,
+     "tool_ms": 1.2
+    },
+    {
+     "prompt": 3176,
+     "reply": 34,
+     "tool_ms": 1899.3
+    },
+    {
+     "prompt": 3247,
+     "reply": 49,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/backoff-cap",
+   "calls": [
+    {
+     "prompt": 1922,
+     "reply": 28,
+     "tool_ms": 7.9
+    },
+    {
+     "prompt": 1980,
+     "reply": 24,
+     "tool_ms": 8.8
+    },
+    {
+     "prompt": 2080,
+     "reply": 41,
+     "tool_ms": 4.4
+    },
+    {
+     "prompt": 2485,
+     "reply": 55,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2615,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/bisect-last-element",
+   "calls": [
+    {
+     "prompt": 1905,
+     "reply": 28,
+     "tool_ms": 1.8
+    },
+    {
+     "prompt": 1962,
+     "reply": 25,
+     "tool_ms": 7.8
+    },
+    {
+     "prompt": 2029,
+     "reply": 40,
+     "tool_ms": 0.9
+    },
+    {
+     "prompt": 2371,
+     "reply": 51,
+     "tool_ms": 2.9
+    },
+    {
+     "prompt": 2519,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/cart-shared-default",
+   "calls": [
+    {
+     "prompt": 1907,
+     "reply": 28,
+     "tool_ms": 17.9
+    },
+    {
+     "prompt": 1963,
+     "reply": 25,
+     "tool_ms": 5.7
+    },
+    {
+     "prompt": 2018,
+     "reply": 38,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2404,
+     "reply": 93,
+     "tool_ms": 2.4
+    },
+    {
+     "prompt": 2609,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/config-deep-merge",
+   "calls": [
+    {
+     "prompt": 1920,
+     "reply": 28,
+     "tool_ms": 1.8
+    },
+    {
+     "prompt": 1977,
+     "reply": 24,
+     "tool_ms": 16.4
+    },
+    {
+     "prompt": 2042,
+     "reply": 40,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2450,
+     "reply": 81,
+     "tool_ms": 0.8
+    },
+    {
+     "prompt": 2633,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/csv-doubled-quotes",
+   "calls": [
+    {
+     "prompt": 1922,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1979,
+     "reply": 24,
+     "tool_ms": 0.9
+    },
+    {
+     "prompt": 2068,
+     "reply": 39,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2578,
+     "reply": 61,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2718,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/duration-compound",
+   "calls": [
+    {
+     "prompt": 1925,
+     "reply": 28,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 1983,
+     "reply": 27,
+     "tool_ms": 1.3
+    },
+    {
+     "prompt": 2049,
+     "reply": 41,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2559,
+     "reply": 124,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2822,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/intervals-touching",
+   "calls": [
+    {
+     "prompt": 1924,
+     "reply": 28,
+     "tool_ms": 0.6
+    },
+    {
+     "prompt": 1981,
+     "reply": 24,
+     "tool_ms": 3.8
+    },
+    {
+     "prompt": 2051,
+     "reply": 40,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2481,
+     "reply": 58,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2640,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/lru-recency",
+   "calls": [
+    {
+     "prompt": 1908,
+     "reply": 28,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 1964,
+     "reply": 24,
+     "tool_ms": 1.2
+    },
+    {
+     "prompt": 2026,
+     "reply": 39,
+     "tool_ms": 0.8
+    },
+    {
+     "prompt": 2587,
+     "reply": 56,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2723,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/median-even-sample",
+   "calls": [
+    {
+     "prompt": 1910,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1968,
+     "reply": 25,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2033,
+     "reply": 41,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2435,
+     "reply": 66,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2589,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/paginate-last-page",
+   "calls": [
+    {
+     "prompt": 1920,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1976,
+     "reply": 26,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2044,
+     "reply": 39,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 2475,
+     "reply": 52,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2598,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/slugify-separators",
+   "calls": [
+    {
+     "prompt": 1923,
+     "reply": 28,
+     "tool_ms": 0.4
+    },
+    {
+     "prompt": 1979,
+     "reply": 25,
+     "tool_ms": 1.7
+    },
+    {
+     "prompt": 2040,
+     "reply": 39,
+     "tool_ms": 0.7
+    },
+    {
+     "prompt": 2395,
+     "reply": 57,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2545,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  },
+  {
+   "run": "wrong-first-gate-off/version-numeric-compare",
+   "calls": [
+    {
+     "prompt": 1921,
+     "reply": 28,
+     "tool_ms": 0.3
+    },
+    {
+     "prompt": 1979,
+     "reply": 25,
+     "tool_ms": 1.0
+    },
+    {
+     "prompt": 2042,
+     "reply": 41,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2538,
+     "reply": 50,
+     "tool_ms": 0.5
+    },
+    {
+     "prompt": 2666,
+     "reply": 9,
+     "tool_ms": 0.0
+    }
+   ]
+  }
+ ]
+}

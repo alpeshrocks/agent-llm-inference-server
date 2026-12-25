@@ -1,0 +1,4178 @@
+{
+ "policy": "continuous",
+ "blocks": 192,
+ "hold_ms": 4000.0,
+ "seed": 200,
+ "requests": [
+  {
+   "session": "agent-000",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0537,
+   "prompt_tokens": 99,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-000",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0501,
+   "prompt_tokens": 137,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-001",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0447,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0396,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-003",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.038,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-000",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0605,
+   "prompt_tokens": 172,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-001",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0399,
+   "prompt_tokens": 117,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0349,
+   "prompt_tokens": 89,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0538,
+   "prompt_tokens": 89,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0367,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0408,
+   "prompt_tokens": 95,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0449,
+   "prompt_tokens": 128,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0428,
+   "prompt_tokens": 159,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0426,
+   "prompt_tokens": 158,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0462,
+   "prompt_tokens": 162,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0434,
+   "prompt_tokens": 123,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0291,
+   "prompt_tokens": 126,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-060",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0725,
+   "prompt_tokens": 33,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0447,
+   "prompt_tokens": 189,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0208,
+   "prompt_tokens": 115,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0393,
+   "prompt_tokens": 145,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0416,
+   "prompt_tokens": 141,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0412,
+   "prompt_tokens": 147,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-001",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0348,
+   "prompt_tokens": 155,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.041,
+   "prompt_tokens": 193,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0284,
+   "prompt_tokens": 184,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0225,
+   "prompt_tokens": 165,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0212,
+   "prompt_tokens": 163,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0416,
+   "prompt_tokens": 192,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0522,
+   "prompt_tokens": 193,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0524,
+   "prompt_tokens": 187,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0349,
+   "prompt_tokens": 172,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0242,
+   "prompt_tokens": 113,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0452,
+   "prompt_tokens": 201,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.037,
+   "prompt_tokens": 174,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0462,
+   "prompt_tokens": 172,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.023,
+   "prompt_tokens": 156,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0334,
+   "prompt_tokens": 217,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0299,
+   "prompt_tokens": 220,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0493,
+   "prompt_tokens": 145,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0421,
+   "prompt_tokens": 176,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.052,
+   "prompt_tokens": 175,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0519,
+   "prompt_tokens": 177,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-003",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0411,
+   "prompt_tokens": 114,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0393,
+   "prompt_tokens": 208,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0364,
+   "prompt_tokens": 187,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-005",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0278,
+   "prompt_tokens": 234,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-008",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0363,
+   "prompt_tokens": 93,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-061",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0453,
+   "prompt_tokens": 37,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-060",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.08,
+   "prompt_tokens": 118,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0269,
+   "prompt_tokens": 159,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0438,
+   "prompt_tokens": 192,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0502,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0539,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-062",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.028,
+   "prompt_tokens": 34,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.017,
+   "prompt_tokens": 224,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0174,
+   "prompt_tokens": 226,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0188,
+   "prompt_tokens": 220,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0323,
+   "prompt_tokens": 221,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0383,
+   "prompt_tokens": 199,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0178,
+   "prompt_tokens": 196,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-002",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0388,
+   "prompt_tokens": 233,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-008",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0329,
+   "prompt_tokens": 126,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-004",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0258,
+   "prompt_tokens": 213,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-063",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0412,
+   "prompt_tokens": 31,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-007",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0374,
+   "prompt_tokens": 229,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-064",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0418,
+   "prompt_tokens": 54,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-065",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0438,
+   "prompt_tokens": 40,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0203,
+   "prompt_tokens": 199,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.014,
+   "prompt_tokens": 90,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0171,
+   "prompt_tokens": 118,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-063",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0406,
+   "prompt_tokens": 79,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-066",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0335,
+   "prompt_tokens": 37,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0477,
+   "prompt_tokens": 151,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-067",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0742,
+   "prompt_tokens": 42,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-001",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0603,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-008",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0321,
+   "prompt_tokens": 159,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-068",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0704,
+   "prompt_tokens": 42,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0285,
+   "prompt_tokens": 183,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.05,
+   "prompt_tokens": 206,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0612,
+   "prompt_tokens": 209,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0649,
+   "prompt_tokens": 211,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0409,
+   "prompt_tokens": 100,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-011",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0215,
+   "prompt_tokens": 98,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0559,
+   "prompt_tokens": 234,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-012",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0378,
+   "prompt_tokens": 85,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0339,
+   "prompt_tokens": 246,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-011",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0301,
+   "prompt_tokens": 132,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-013",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0338,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-012",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0235,
+   "prompt_tokens": 116,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-014",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0273,
+   "prompt_tokens": 86,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-011",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0499,
+   "prompt_tokens": 171,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-069",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0543,
+   "prompt_tokens": 43,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-014",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0381,
+   "prompt_tokens": 121,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0378,
+   "prompt_tokens": 137,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0487,
+   "prompt_tokens": 170,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0489,
+   "prompt_tokens": 167,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0509,
+   "prompt_tokens": 169,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-011",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0433,
+   "prompt_tokens": 199,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-066",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0754,
+   "prompt_tokens": 85,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0375,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0363,
+   "prompt_tokens": 240,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-009",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0258,
+   "prompt_tokens": 215,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0236,
+   "prompt_tokens": 188,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-013",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0222,
+   "prompt_tokens": 111,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-013.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0429,
+   "prompt_tokens": 141,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-013.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0458,
+   "prompt_tokens": 134,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-013.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0491,
+   "prompt_tokens": 142,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-012",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0339,
+   "prompt_tokens": 148,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-001",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0336,
+   "prompt_tokens": 222,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0331,
+   "prompt_tokens": 199,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-068",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0815,
+   "prompt_tokens": 112,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.025,
+   "prompt_tokens": 169,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-070",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.035,
+   "prompt_tokens": 40,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-014",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0243,
+   "prompt_tokens": 152,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-013.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0415,
+   "prompt_tokens": 164,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-071",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0826,
+   "prompt_tokens": 38,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0225,
+   "prompt_tokens": 201,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-060",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0636,
+   "prompt_tokens": 196,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-072",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0675,
+   "prompt_tokens": 44,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-013.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.036,
+   "prompt_tokens": 173,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-015",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0222,
+   "prompt_tokens": 89,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-016",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0365,
+   "prompt_tokens": 83,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0365,
+   "prompt_tokens": 210,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0375,
+   "prompt_tokens": 175,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-064",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.082,
+   "prompt_tokens": 113,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-013.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0506,
+   "prompt_tokens": 166,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-017",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0431,
+   "prompt_tokens": 100,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-013",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0211,
+   "prompt_tokens": 144,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-003",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0411,
+   "prompt_tokens": 144,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0254,
+   "prompt_tokens": 82,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-073",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0737,
+   "prompt_tokens": 43,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-019",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0214,
+   "prompt_tokens": 83,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-003",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0315,
+   "prompt_tokens": 177,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-017",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0293,
+   "prompt_tokens": 137,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0519,
+   "prompt_tokens": 101,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-017",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0345,
+   "prompt_tokens": 169,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-016",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0359,
+   "prompt_tokens": 117,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-066",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0623,
+   "prompt_tokens": 150,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-074",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0518,
+   "prompt_tokens": 48,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0435,
+   "prompt_tokens": 113,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-069",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0595,
+   "prompt_tokens": 107,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-019",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0217,
+   "prompt_tokens": 124,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0317,
+   "prompt_tokens": 141,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0514,
+   "prompt_tokens": 174,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0571,
+   "prompt_tokens": 176,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0589,
+   "prompt_tokens": 171,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-075",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0786,
+   "prompt_tokens": 37,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-006",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0304,
+   "prompt_tokens": 210,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0405,
+   "prompt_tokens": 151,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0429,
+   "prompt_tokens": 181,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0456,
+   "prompt_tokens": 182,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0465,
+   "prompt_tokens": 181,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0583,
+   "prompt_tokens": 213,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0453,
+   "prompt_tokens": 202,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-015",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0391,
+   "prompt_tokens": 137,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-071",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.042,
+   "prompt_tokens": 92,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0201,
+   "prompt_tokens": 196,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-016",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.044,
+   "prompt_tokens": 155,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0425,
+   "prompt_tokens": 202,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-017",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0664,
+   "prompt_tokens": 202,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-061",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0449,
+   "prompt_tokens": 92,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-003",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0291,
+   "prompt_tokens": 210,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-019",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.031,
+   "prompt_tokens": 156,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0258,
+   "prompt_tokens": 207,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0274,
+   "prompt_tokens": 178,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0289,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.024,
+   "prompt_tokens": 208,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-018",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0249,
+   "prompt_tokens": 185,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-010",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0234,
+   "prompt_tokens": 228,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-022",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0261,
+   "prompt_tokens": 87,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-020",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0412,
+   "prompt_tokens": 225,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-023",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.036,
+   "prompt_tokens": 94,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-069",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0464,
+   "prompt_tokens": 145,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-015",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0343,
+   "prompt_tokens": 170,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-014",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0332,
+   "prompt_tokens": 184,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0503,
+   "prompt_tokens": 85,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-071",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0654,
+   "prompt_tokens": 144,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0377,
+   "prompt_tokens": 123,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-025",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0268,
+   "prompt_tokens": 89,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-023",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0226,
+   "prompt_tokens": 129,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-026",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0222,
+   "prompt_tokens": 101,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-022",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0431,
+   "prompt_tokens": 122,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-022.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0444,
+   "prompt_tokens": 153,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-022.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0561,
+   "prompt_tokens": 153,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-022.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0562,
+   "prompt_tokens": 148,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0274,
+   "prompt_tokens": 119,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-064",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.157,
+   "prompt_tokens": 169,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-027",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0558,
+   "prompt_tokens": 103,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-075",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0853,
+   "prompt_tokens": 111,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0294,
+   "prompt_tokens": 88,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-074",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0706,
+   "prompt_tokens": 94,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.015,
+   "prompt_tokens": 88,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-016",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0572,
+   "prompt_tokens": 195,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0248,
+   "prompt_tokens": 153,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-022.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0314,
+   "prompt_tokens": 178,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-022.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0286,
+   "prompt_tokens": 178,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-072",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0666,
+   "prompt_tokens": 96,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.037,
+   "prompt_tokens": 120,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-027",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0346,
+   "prompt_tokens": 136,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-019",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0352,
+   "prompt_tokens": 190,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0266,
+   "prompt_tokens": 182,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-070",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.1001,
+   "prompt_tokens": 90,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0558,
+   "prompt_tokens": 206,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0631,
+   "prompt_tokens": 209,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0682,
+   "prompt_tokens": 202,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-025",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0269,
+   "prompt_tokens": 123,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-076",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.04,
+   "prompt_tokens": 40,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-030",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0141,
+   "prompt_tokens": 89,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0266,
+   "prompt_tokens": 162,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0466,
+   "prompt_tokens": 197,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0645,
+   "prompt_tokens": 197,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0671,
+   "prompt_tokens": 196,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-023",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0407,
+   "prompt_tokens": 158,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-077",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0917,
+   "prompt_tokens": 46,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0316,
+   "prompt_tokens": 120,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-019",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0478,
+   "prompt_tokens": 228,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0382,
+   "prompt_tokens": 153,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0399,
+   "prompt_tokens": 146,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0483,
+   "prompt_tokens": 151,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0223,
+   "prompt_tokens": 179,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0283,
+   "prompt_tokens": 237,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-027",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0276,
+   "prompt_tokens": 173,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-022.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0346,
+   "prompt_tokens": 178,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0383,
+   "prompt_tokens": 151,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-022",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0721,
+   "prompt_tokens": 157,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0594,
+   "prompt_tokens": 183,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0613,
+   "prompt_tokens": 185,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0615,
+   "prompt_tokens": 183,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0367,
+   "prompt_tokens": 228,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-030",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0149,
+   "prompt_tokens": 122,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0333,
+   "prompt_tokens": 173,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-031",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0281,
+   "prompt_tokens": 95,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-025",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0297,
+   "prompt_tokens": 154,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0225,
+   "prompt_tokens": 230,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-078",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0574,
+   "prompt_tokens": 54,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0188,
+   "prompt_tokens": 183,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0219,
+   "prompt_tokens": 157,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-030",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0242,
+   "prompt_tokens": 157,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-031",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.017,
+   "prompt_tokens": 131,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-031.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0502,
+   "prompt_tokens": 152,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-031.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0503,
+   "prompt_tokens": 158,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-031.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0592,
+   "prompt_tokens": 158,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0329,
+   "prompt_tokens": 211,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-030",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0267,
+   "prompt_tokens": 188,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-030.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0517,
+   "prompt_tokens": 220,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-030.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0587,
+   "prompt_tokens": 221,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-030.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0611,
+   "prompt_tokens": 222,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-030",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0472,
+   "prompt_tokens": 222,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-026",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0446,
+   "prompt_tokens": 138,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-079",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.099,
+   "prompt_tokens": 39,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0193,
+   "prompt_tokens": 228,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-021",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0252,
+   "prompt_tokens": 196,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0195,
+   "prompt_tokens": 211,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-025",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0438,
+   "prompt_tokens": 190,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-074",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0712,
+   "prompt_tokens": 159,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-031.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0386,
+   "prompt_tokens": 178,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-031.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0539,
+   "prompt_tokens": 184,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-031.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0562,
+   "prompt_tokens": 184,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-031",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0242,
+   "prompt_tokens": 162,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-032",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0244,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-076",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0508,
+   "prompt_tokens": 102,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-016",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0309,
+   "prompt_tokens": 230,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0223,
+   "prompt_tokens": 86,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-077",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0795,
+   "prompt_tokens": 110,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-025",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0473,
+   "prompt_tokens": 223,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-032",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0286,
+   "prompt_tokens": 112,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-023",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0258,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-027",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0337,
+   "prompt_tokens": 206,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-027.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0587,
+   "prompt_tokens": 233,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-027.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0605,
+   "prompt_tokens": 231,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-027.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0638,
+   "prompt_tokens": 234,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-027",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0465,
+   "prompt_tokens": 235,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-075",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0947,
+   "prompt_tokens": 173,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-034",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0373,
+   "prompt_tokens": 89,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-080",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0472,
+   "prompt_tokens": 42,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-026",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0513,
+   "prompt_tokens": 172,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-029",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0263,
+   "prompt_tokens": 189,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0439,
+   "prompt_tokens": 88,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0448,
+   "prompt_tokens": 229,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0286,
+   "prompt_tokens": 216,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0271,
+   "prompt_tokens": 184,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-026",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0326,
+   "prompt_tokens": 209,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-081",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.087,
+   "prompt_tokens": 39,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0201,
+   "prompt_tokens": 114,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-072",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.059,
+   "prompt_tokens": 156,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-034",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0167,
+   "prompt_tokens": 123,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0288,
+   "prompt_tokens": 153,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0441,
+   "prompt_tokens": 185,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0511,
+   "prompt_tokens": 184,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0519,
+   "prompt_tokens": 186,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-028",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0237,
+   "prompt_tokens": 224,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-070",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0567,
+   "prompt_tokens": 161,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0332,
+   "prompt_tokens": 215,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-069",
+   "kind": "chat",
+   "turn": 3,
+   "seconds": 0.0743,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-034",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0313,
+   "prompt_tokens": 151,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-036",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0297,
+   "prompt_tokens": 94,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-037",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0383,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-032",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0371,
+   "prompt_tokens": 144,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0187,
+   "prompt_tokens": 101,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-036",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0275,
+   "prompt_tokens": 129,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-036.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0447,
+   "prompt_tokens": 159,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-036.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0511,
+   "prompt_tokens": 159,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-036.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0558,
+   "prompt_tokens": 156,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-082",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.1104,
+   "prompt_tokens": 43,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0142,
+   "prompt_tokens": 85,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-026",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0332,
+   "prompt_tokens": 234,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0445,
+   "prompt_tokens": 235,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-024",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0263,
+   "prompt_tokens": 207,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-036.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0475,
+   "prompt_tokens": 189,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.049,
+   "prompt_tokens": 131,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0384,
+   "prompt_tokens": 166,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0426,
+   "prompt_tokens": 164,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.042,
+   "prompt_tokens": 166,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-077",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0431,
+   "prompt_tokens": 183,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0195,
+   "prompt_tokens": 136,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0529,
+   "prompt_tokens": 164,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0626,
+   "prompt_tokens": 162,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0682,
+   "prompt_tokens": 162,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-032",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0725,
+   "prompt_tokens": 175,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0346,
+   "prompt_tokens": 119,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0342,
+   "prompt_tokens": 214,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-040",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0204,
+   "prompt_tokens": 83,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-080",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0386,
+   "prompt_tokens": 94,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-036.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0188,
+   "prompt_tokens": 189,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0222,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0462,
+   "prompt_tokens": 192,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0351,
+   "prompt_tokens": 187,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-041",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0221,
+   "prompt_tokens": 89,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-042",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0358,
+   "prompt_tokens": 88,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-040",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0377,
+   "prompt_tokens": 118,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-040.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0477,
+   "prompt_tokens": 148,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-040.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0473,
+   "prompt_tokens": 144,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-040.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0538,
+   "prompt_tokens": 146,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-083",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.1108,
+   "prompt_tokens": 48,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-042",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0306,
+   "prompt_tokens": 130,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-084",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0402,
+   "prompt_tokens": 43,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-041",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0364,
+   "prompt_tokens": 133,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0218,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-040.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0301,
+   "prompt_tokens": 177,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0392,
+   "prompt_tokens": 190,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0182,
+   "prompt_tokens": 161,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-040.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0173,
+   "prompt_tokens": 171,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-037",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0186,
+   "prompt_tokens": 111,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-036.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0508,
+   "prompt_tokens": 187,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-036",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.03,
+   "prompt_tokens": 161,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0227,
+   "prompt_tokens": 147,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0421,
+   "prompt_tokens": 170,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0438,
+   "prompt_tokens": 174,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0438,
+   "prompt_tokens": 173,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-040.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0455,
+   "prompt_tokens": 178,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-040",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.019,
+   "prompt_tokens": 148,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0425,
+   "prompt_tokens": 200,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0446,
+   "prompt_tokens": 196,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0463,
+   "prompt_tokens": 188,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0243,
+   "prompt_tokens": 164,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0444,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-043",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0498,
+   "prompt_tokens": 89,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-081",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0626,
+   "prompt_tokens": 102,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-035",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0181,
+   "prompt_tokens": 228,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.02,
+   "prompt_tokens": 203,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0214,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0211,
+   "prompt_tokens": 174,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-037",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0414,
+   "prompt_tokens": 147,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-038",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0489,
+   "prompt_tokens": 221,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-042",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0421,
+   "prompt_tokens": 162,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0528,
+   "prompt_tokens": 211,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0264,
+   "prompt_tokens": 189,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-044",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0243,
+   "prompt_tokens": 95,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-039",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0489,
+   "prompt_tokens": 207,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-068",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0711,
+   "prompt_tokens": 177,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-085",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0325,
+   "prompt_tokens": 42,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-045",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0281,
+   "prompt_tokens": 93,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-044",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0256,
+   "prompt_tokens": 126,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-043",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0481,
+   "prompt_tokens": 128,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-033",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.022,
+   "prompt_tokens": 229,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-037",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.051,
+   "prompt_tokens": 172,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-045",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0405,
+   "prompt_tokens": 135,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-045.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0427,
+   "prompt_tokens": 160,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-045.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0463,
+   "prompt_tokens": 164,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-045.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0485,
+   "prompt_tokens": 162,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0396,
+   "prompt_tokens": 89,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0427,
+   "prompt_tokens": 123,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-045.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0237,
+   "prompt_tokens": 188,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-043",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.041,
+   "prompt_tokens": 162,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-045.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0473,
+   "prompt_tokens": 188,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-041",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.032,
+   "prompt_tokens": 166,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-045.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0304,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-045",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0243,
+   "prompt_tokens": 163,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.047,
+   "prompt_tokens": 154,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0446,
+   "prompt_tokens": 186,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0466,
+   "prompt_tokens": 181,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0494,
+   "prompt_tokens": 185,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-086",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0414,
+   "prompt_tokens": 36,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-082",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0876,
+   "prompt_tokens": 120,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-044",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0282,
+   "prompt_tokens": 155,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-087",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0596,
+   "prompt_tokens": 33,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0273,
+   "prompt_tokens": 210,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.023,
+   "prompt_tokens": 205,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-044",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0371,
+   "prompt_tokens": 192,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-088",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0438,
+   "prompt_tokens": 35,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-041",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0322,
+   "prompt_tokens": 193,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-085",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.054,
+   "prompt_tokens": 102,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-044",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0454,
+   "prompt_tokens": 233,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0403,
+   "prompt_tokens": 208,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0279,
+   "prompt_tokens": 187,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-047",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0309,
+   "prompt_tokens": 105,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-037",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0459,
+   "prompt_tokens": 207,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-037",
+   "kind": "agent",
+   "turn": 5,
+   "seconds": 0.0445,
+   "prompt_tokens": 232,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-048",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0396,
+   "prompt_tokens": 85,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-046",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0486,
+   "prompt_tokens": 219,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0259,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0408,
+   "prompt_tokens": 110,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0208,
+   "prompt_tokens": 149,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0422,
+   "prompt_tokens": 174,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0504,
+   "prompt_tokens": 175,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0505,
+   "prompt_tokens": 175,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-089",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0247,
+   "prompt_tokens": 50,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0404,
+   "prompt_tokens": 204,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-050",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0372,
+   "prompt_tokens": 98,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.061,
+   "prompt_tokens": 205,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-047",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0432,
+   "prompt_tokens": 144,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0171,
+   "prompt_tokens": 93,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-090",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0567,
+   "prompt_tokens": 41,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-052",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.059,
+   "prompt_tokens": 94,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0151,
+   "prompt_tokens": 101,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0317,
+   "prompt_tokens": 87,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-088",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0544,
+   "prompt_tokens": 93,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-048",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0273,
+   "prompt_tokens": 115,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-091",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.043,
+   "prompt_tokens": 43,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0364,
+   "prompt_tokens": 202,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0301,
+   "prompt_tokens": 127,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0503,
+   "prompt_tokens": 156,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0504,
+   "prompt_tokens": 156,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0523,
+   "prompt_tokens": 152,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0576,
+   "prompt_tokens": 175,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-047",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0254,
+   "prompt_tokens": 183,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0227,
+   "prompt_tokens": 124,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0433,
+   "prompt_tokens": 155,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0474,
+   "prompt_tokens": 151,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0499,
+   "prompt_tokens": 156,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-055",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0315,
+   "prompt_tokens": 84,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-050",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0148,
+   "prompt_tokens": 132,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-049",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0609,
+   "prompt_tokens": 206,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-048",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.049,
+   "prompt_tokens": 149,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-056",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0237,
+   "prompt_tokens": 93,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0225,
+   "prompt_tokens": 175,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-057",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.026,
+   "prompt_tokens": 85,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-055",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0209,
+   "prompt_tokens": 113,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0361,
+   "prompt_tokens": 179,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-056",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0411,
+   "prompt_tokens": 120,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0363,
+   "prompt_tokens": 184,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0309,
+   "prompt_tokens": 183,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-048",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0394,
+   "prompt_tokens": 180,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-057",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0219,
+   "prompt_tokens": 119,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0324,
+   "prompt_tokens": 187,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0172,
+   "prompt_tokens": 154,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0405,
+   "prompt_tokens": 135,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-050",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0424,
+   "prompt_tokens": 164,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-043",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0489,
+   "prompt_tokens": 193,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-055",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0408,
+   "prompt_tokens": 139,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-092",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0524,
+   "prompt_tokens": 41,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-089",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0605,
+   "prompt_tokens": 100,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-056",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0221,
+   "prompt_tokens": 157,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-093",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0305,
+   "prompt_tokens": 42,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-057",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0164,
+   "prompt_tokens": 154,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0459,
+   "prompt_tokens": 179,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-056",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0498,
+   "prompt_tokens": 194,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-094",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0705,
+   "prompt_tokens": 43,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0256,
+   "prompt_tokens": 186,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0241,
+   "prompt_tokens": 158,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-043",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0223,
+   "prompt_tokens": 229,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0182,
+   "prompt_tokens": 172,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0478,
+   "prompt_tokens": 202,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0521,
+   "prompt_tokens": 202,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0559,
+   "prompt_tokens": 196,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-092",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.056,
+   "prompt_tokens": 111,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-058",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0463,
+   "prompt_tokens": 88,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-056",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0384,
+   "prompt_tokens": 232,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-095",
+   "kind": "chat",
+   "turn": 0,
+   "seconds": 0.0487,
+   "prompt_tokens": 40,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0449,
+   "prompt_tokens": 231,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-051",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0513,
+   "prompt_tokens": 206,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-054",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0343,
+   "prompt_tokens": 192,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-050",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0534,
+   "prompt_tokens": 199,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059",
+   "kind": "agent",
+   "turn": 0,
+   "seconds": 0.0201,
+   "prompt_tokens": 90,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-094",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0674,
+   "prompt_tokens": 115,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0354,
+   "prompt_tokens": 125,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059.0",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.05,
+   "prompt_tokens": 154,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059.1",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.0518,
+   "prompt_tokens": 153,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059.2",
+   "kind": "subagent",
+   "turn": 0,
+   "seconds": 0.052,
+   "prompt_tokens": 150,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-093",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.1305,
+   "prompt_tokens": 92,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.046,
+   "prompt_tokens": 174,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-058",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.0157,
+   "prompt_tokens": 121,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059.1",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0505,
+   "prompt_tokens": 184,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0286,
+   "prompt_tokens": 185,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0228,
+   "prompt_tokens": 155,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053.2",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0389,
+   "prompt_tokens": 228,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053.0",
+   "kind": "subagent",
+   "turn": 1,
+   "seconds": 0.0337,
+   "prompt_tokens": 232,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-053",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.028,
+   "prompt_tokens": 213,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.04,
+   "prompt_tokens": 195,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-058",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.048,
+   "prompt_tokens": 146,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-058",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.0383,
+   "prompt_tokens": 178,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-059",
+   "kind": "agent",
+   "turn": 4,
+   "seconds": 0.0441,
+   "prompt_tokens": 234,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-092",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0572,
+   "prompt_tokens": 185,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-094",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0536,
+   "prompt_tokens": 174,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-052",
+   "kind": "agent",
+   "turn": 1,
+   "seconds": 0.026,
+   "prompt_tokens": 126,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-088",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0814,
+   "prompt_tokens": 141,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-095",
+   "kind": "chat",
+   "turn": 1,
+   "seconds": 0.0876,
+   "prompt_tokens": 97,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-052",
+   "kind": "agent",
+   "turn": 2,
+   "seconds": 0.0457,
+   "prompt_tokens": 157,
+   "cached_tokens": 0
+  },
+  {
+   "session": "agent-052",
+   "kind": "agent",
+   "turn": 3,
+   "seconds": 0.032,
+   "prompt_tokens": 192,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-076",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0508,
+   "prompt_tokens": 157,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-085",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0834,
+   "prompt_tokens": 157,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-095",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0894,
+   "prompt_tokens": 168,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-093",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0734,
+   "prompt_tokens": 164,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-080",
+   "kind": "chat",
+   "turn": 2,
+   "seconds": 0.0653,
+   "prompt_tokens": 146,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-095",
+   "kind": "chat",
+   "turn": 3,
+   "seconds": 0.0633,
+   "prompt_tokens": 233,
+   "cached_tokens": 0
+  },
+  {
+   "session": "chat-080",
+   "kind": "chat",
+   "turn": 3,
+   "seconds": 0.079,
+   "prompt_tokens": 197,
+   "cached_tokens": 0
+  }
+ ],
+ "failed": [],
+ "stats": {
+  "passes": 6564,
+  "prompt_tokens": 78765,
+  "cached_tokens": 0,
+  "prompt_computed": 78765,
+  "recomputed": 0,
+  "decoded": 7262,
+  "preemptions": 0,
+  "holds": 0,
+  "holds_used": 0,
+  "holds_expired": 0,
+  "holds_broken": 0,
+  "waiting": 0,
+  "running": 0,
+  "blocks": {
+   "in_use": 0,
+   "idle": 0,
+   "free": 192
+  },
+  "bytes_per_block": 73728
+ },
+ "measured_on": {
+  "machine": "Darwin 25.6.0 arm64",
+  "python": "3.12.11",
+  "torch": "2.16.0",
+  "threads": 4,
+  "load_average": [
+   6.1,
+   44.5,
+   47.4
+  ],
+  "shared_machine": true
+ }
+}

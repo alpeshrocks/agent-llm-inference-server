@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.env
+.DS_Store
+.idea/
+.vscode/
+/runs/
+*.pt
+*.safetensors

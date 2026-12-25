@@ -1,0 +1,61 @@
+{
+ "rows_computed_together": 250,
+ "same_bits_when_n_rows_are_computed_alone": {
+  "float32": {
+   "output projection": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "8": true,
+    "16": true,
+    "32": true
+   },
+   "attention scores": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": true,
+    "5": true,
+    "8": true,
+    "16": true,
+    "32": true
+   }
+  },
+  "float64": {
+   "output projection": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "8": true,
+    "16": true,
+    "32": true
+   },
+   "attention scores": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "8": true,
+    "16": true,
+    "32": true
+   }
+  }
+ },
+ "measured_on": {
+  "machine": "Darwin 25.6.0 arm64",
+  "python": "3.12.11",
+  "torch": "2.16.0",
+  "threads": 4,
+  "load_average": [
+   33.9,
+   86.9,
+   66.0
+  ],
+  "shared_machine": true
+ }
+}

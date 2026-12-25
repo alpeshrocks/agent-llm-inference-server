@@ -1,0 +1,95 @@
+{
+ "logits": [
+  {
+   "dtype": "float32",
+   "prompts": 160,
+   "largest_difference": {
+    "plain pass repeated": 0.0,
+    "through blocks, alone": 9.5367431640625e-06,
+    "prefix cached, last token alone": 1.5735626220703125e-05,
+    "in a padded batch of 8": 6.198883056640625e-06,
+    "prefix cached and batched": 6.198883056640625e-06
+   },
+   "bit_identical": {
+    "plain pass repeated": 160,
+    "through blocks, alone": 0,
+    "prefix cached, last token alone": 0,
+    "in a padded batch of 8": 155,
+    "prefix cached and batched": 155
+   },
+   "smallest_margin": 0.0017995834350585938,
+   "median_margin": 1.438262939453125
+  },
+  {
+   "dtype": "float64",
+   "prompts": 160,
+   "largest_difference": {
+    "plain pass repeated": 0.0,
+    "through blocks, alone": 1.3322676295501878e-14,
+    "prefix cached, last token alone": 2.398081733190338e-14,
+    "in a padded batch of 8": 1.0325074129013956e-14,
+    "prefix cached and batched": 1.5987211554602254e-14
+   },
+   "bit_identical": {
+    "plain pass repeated": 160,
+    "through blocks, alone": 0,
+    "prefix cached, last token alone": 0,
+    "in a padded batch of 8": 158,
+    "prefix cached and batched": 0
+   },
+   "smallest_margin": 0.0017980604462408678,
+   "median_margin": 1.4382679774273512
+  }
+ ],
+ "tokens": {
+  "float32": {
+   "one at a time": {
+    "requests_equal": 60,
+    "requests": 60,
+    "tokens": 1506,
+    "preemptions": 0,
+    "cached_tokens": 0
+   },
+   "static batches": {
+    "requests_equal": 60,
+    "requests": 60,
+    "tokens": 1506,
+    "preemptions": 5,
+    "cached_tokens": 0
+   },
+   "continuous": {
+    "requests_equal": 60,
+    "requests": 60,
+    "tokens": 1506,
+    "preemptions": 17,
+    "cached_tokens": 0
+   },
+   "prefix reuse": {
+    "requests_equal": 60,
+    "requests": 60,
+    "tokens": 1506,
+    "preemptions": 24,
+    "cached_tokens": 768
+   },
+   "hold": {
+    "requests_equal": 60,
+    "requests": 60,
+    "tokens": 1506,
+    "preemptions": 24,
+    "cached_tokens": 768
+   }
+  }
+ },
+ "measured_on": {
+  "machine": "Darwin 25.6.0 arm64",
+  "python": "3.12.11",
+  "torch": "2.16.0",
+  "threads": 4,
+  "load_average": [
+   62.6,
+   66.4,
+   40.9
+  ],
+  "shared_machine": true
+ }
+}

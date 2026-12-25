@@ -1,0 +1,18 @@
+Server: http://127.0.0.1:8757, model: gpt-toolcall-full
+
+Turn 1: user: Change 40 usd into eur.
+  model calls convert_currency({"amount":400,"source":"usd","target":"eur"})
+  prompt 20 tokens, 0 from cache
+
+Turn 2: tool: 36.8 eur
+  model says "The convert_currency call failed: invalid input."
+  prompt 51 tokens, 40 from cache
+
+127 requests in 15 simulated seconds, 96 cache blocks, fake model
+policy            computed   cached  passes   chat waits, p95
+one at a time       17,930       0%   2,597            692 ms
+static batches      17,930       0%   2,163            185 ms
+continuous          17,930       0%   1,828             22 ms
+prefix reuse         6,954      61%   1,848             18 ms
+hold                 6,226      65%   1,896            164 ms
+soft hold            6,266      65%   1,846             18 ms

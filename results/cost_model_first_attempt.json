@@ -1,0 +1,261 @@
+{
+ "per_pass_ms": 6.061,
+ "per_token_ms": 0.0578,
+ "r_squared": 0.352,
+ "repeats": 15,
+ "backend": "gpt-toolcall-full",
+ "rows": [
+  {
+   "context": 64,
+   "replies": 0,
+   "chunk": 16,
+   "tokens": 16,
+   "median_ms": 6.257,
+   "fastest_ms": 4.442
+  },
+  {
+   "context": 64,
+   "replies": 0,
+   "chunk": 64,
+   "tokens": 64,
+   "median_ms": 10.257,
+   "fastest_ms": 6.693
+  },
+  {
+   "context": 64,
+   "replies": 0,
+   "chunk": 120,
+   "tokens": 120,
+   "median_ms": 14.493,
+   "fastest_ms": 11.677
+  },
+  {
+   "context": 64,
+   "replies": 1,
+   "chunk": 0,
+   "tokens": 1,
+   "median_ms": 3.419,
+   "fastest_ms": 2.604
+  },
+  {
+   "context": 64,
+   "replies": 1,
+   "chunk": 16,
+   "tokens": 17,
+   "median_ms": 10.453,
+   "fastest_ms": 7.419
+  },
+  {
+   "context": 64,
+   "replies": 1,
+   "chunk": 64,
+   "tokens": 65,
+   "median_ms": 13.676,
+   "fastest_ms": 12.417
+  },
+  {
+   "context": 64,
+   "replies": 1,
+   "chunk": 120,
+   "tokens": 121,
+   "median_ms": 19.38,
+   "fastest_ms": 15.312
+  },
+  {
+   "context": 64,
+   "replies": 4,
+   "chunk": 0,
+   "tokens": 4,
+   "median_ms": 5.676,
+   "fastest_ms": 4.821
+  },
+  {
+   "context": 64,
+   "replies": 4,
+   "chunk": 16,
+   "tokens": 20,
+   "median_ms": 12.886,
+   "fastest_ms": 7.6
+  },
+  {
+   "context": 64,
+   "replies": 4,
+   "chunk": 64,
+   "tokens": 68,
+   "median_ms": 16.304,
+   "fastest_ms": 12.393
+  },
+  {
+   "context": 64,
+   "replies": 4,
+   "chunk": 120,
+   "tokens": 124,
+   "median_ms": 19.422,
+   "fastest_ms": 13.711
+  },
+  {
+   "context": 64,
+   "replies": 8,
+   "chunk": 0,
+   "tokens": 8,
+   "median_ms": 10.296,
+   "fastest_ms": 4.255
+  },
+  {
+   "context": 64,
+   "replies": 8,
+   "chunk": 16,
+   "tokens": 24,
+   "median_ms": 14.43,
+   "fastest_ms": 8.813
+  },
+  {
+   "context": 64,
+   "replies": 8,
+   "chunk": 64,
+   "tokens": 72,
+   "median_ms": 11.859,
+   "fastest_ms": 10.565
+  },
+  {
+   "context": 64,
+   "replies": 8,
+   "chunk": 120,
+   "tokens": 128,
+   "median_ms": 13.658,
+   "fastest_ms": 11.652
+  },
+  {
+   "context": 120,
+   "replies": 0,
+   "chunk": 16,
+   "tokens": 16,
+   "median_ms": 4.765,
+   "fastest_ms": 3.305
+  },
+  {
+   "context": 120,
+   "replies": 0,
+   "chunk": 64,
+   "tokens": 64,
+   "median_ms": 7.139,
+   "fastest_ms": 5.283
+  },
+  {
+   "context": 120,
+   "replies": 0,
+   "chunk": 120,
+   "tokens": 120,
+   "median_ms": 8.735,
+   "fastest_ms": 7.656
+  },
+  {
+   "context": 120,
+   "replies": 1,
+   "chunk": 0,
+   "tokens": 1,
+   "median_ms": 2.302,
+   "fastest_ms": 1.884
+  },
+  {
+   "context": 120,
+   "replies": 1,
+   "chunk": 16,
+   "tokens": 17,
+   "median_ms": 6.678,
+   "fastest_ms": 4.836
+  },
+  {
+   "context": 120,
+   "replies": 1,
+   "chunk": 64,
+   "tokens": 65,
+   "median_ms": 7.854,
+   "fastest_ms": 7.079
+  },
+  {
+   "context": 120,
+   "replies": 1,
+   "chunk": 120,
+   "tokens": 121,
+   "median_ms": 8.254,
+   "fastest_ms": 7.848
+  },
+  {
+   "context": 120,
+   "replies": 4,
+   "chunk": 0,
+   "tokens": 4,
+   "median_ms": 3.094,
+   "fastest_ms": 2.776
+  },
+  {
+   "context": 120,
+   "replies": 4,
+   "chunk": 16,
+   "tokens": 20,
+   "median_ms": 5.463,
+   "fastest_ms": 5.168
+  },
+  {
+   "context": 120,
+   "replies": 4,
+   "chunk": 64,
+   "tokens": 68,
+   "median_ms": 7.279,
+   "fastest_ms": 6.854
+  },
+  {
+   "context": 120,
+   "replies": 4,
+   "chunk": 120,
+   "tokens": 124,
+   "median_ms": 8.84,
+   "fastest_ms": 7.716
+  },
+  {
+   "context": 120,
+   "replies": 8,
+   "chunk": 0,
+   "tokens": 8,
+   "median_ms": 3.395,
+   "fastest_ms": 3.093
+  },
+  {
+   "context": 120,
+   "replies": 8,
+   "chunk": 16,
+   "tokens": 24,
+   "median_ms": 6.194,
+   "fastest_ms": 5.403
+  },
+  {
+   "context": 120,
+   "replies": 8,
+   "chunk": 64,
+   "tokens": 72,
+   "median_ms": 8.662,
+   "fastest_ms": 7.104
+  },
+  {
+   "context": 120,
+   "replies": 8,
+   "chunk": 120,
+   "tokens": 128,
+   "median_ms": 9.267,
+   "fastest_ms": 8.622
+  }
+ ],
+ "measured_on": {
+  "machine": "Darwin 25.6.0 arm64",
+  "python": "3.12.11",
+  "torch": "2.16.0",
+  "threads": 4,
+  "load_average": [
+   116.3,
+   75.0,
+   41.2
+  ],
+  "shared_machine": true
+ }
+}

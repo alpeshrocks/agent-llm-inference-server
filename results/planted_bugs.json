@@ -1,0 +1,42 @@
+[
+ {
+  "bug": "none",
+  "caught": false
+ },
+ {
+  "bug": "the last prompt token is taken from the cache, so nothing is left to compute",
+  "caught": true
+ },
+ {
+  "bug": "cached blocks are not protected while room is made for the rest",
+  "caught": true
+ },
+ {
+  "bug": "a job keeps its own duplicate blocks after storing them",
+  "caught": true
+ },
+ {
+  "bug": "a preempted job does not give its blocks back",
+  "caught": true
+ },
+ {
+  "bug": "a hold is never given back",
+  "caught": true
+ },
+ {
+  "bug": "one block too few is reserved when a reply crosses a block border",
+  "caught": true
+ },
+ {
+  "bug": "eviction ignores that a block is in use",
+  "caught": true
+ },
+ {
+  "bug": "splitting an edge leaves the blocks on the wrong half",
+  "caught": true
+ },
+ {
+  "bug": "the match runs one block past the shared part",
+  "caught": true
+ }
+]
