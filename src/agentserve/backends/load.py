@@ -7,7 +7,7 @@ from pathlib import Path
 from agentserve.backends.base import Backend
 from agentserve.backends.fake import FakeBackend
 
-SIBLING = Path(__file__).resolve().parents[4] / "gpt-from-scratch-toolcalling" / "runs"
+SIBLING = Path(__file__).resolve().parents[4] / "pytorch-gpt-tool-calling" / "runs"
 CHECKPOINT = "toolcall/full.pt"
 
 
@@ -34,7 +34,7 @@ def load_backend(spec: str) -> Backend:
         if not path.exists():
             raise FileNotFoundError(
                 f"no weights at {path}. Train them with `make results` in "
-                "gpt-from-scratch-toolcalling, or set AGENT_SERVE_WEIGHTS."
+                "pytorch-gpt-tool-calling, or set AGENT_SERVE_WEIGHTS."
             )
         return GPTBackend.load(path)
     if rest:

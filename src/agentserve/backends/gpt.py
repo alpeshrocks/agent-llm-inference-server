@@ -1,4 +1,4 @@
-"""The 3.4M-parameter GPT from gpt-from-scratch-toolcalling behind the paged interface.
+"""The 3.4M-parameter GPT from pytorch-gpt-tool-calling behind the paged interface.
 
 The network (rotary positions, RMSNorm, GELU, tied output) and its checkpoints come from
 that repository (same author, MIT). `plain_logits` is its ordinary forward pass.
@@ -76,7 +76,7 @@ class GPTBackend:
 
     @classmethod
     def load(cls, path: Path, dtype: torch.dtype = torch.float32) -> "GPTBackend":
-        """Read a checkpoint written by gpt-from-scratch-toolcalling."""
+        """Read a checkpoint written by pytorch-gpt-tool-calling."""
         payload = torch.load(path, map_location="cpu", weights_only=True)
         raw = payload["model_config"]
         if raw["pos"] != "rotary" or raw["norm"] != "rmsnorm" or not raw["tie_weights"]:

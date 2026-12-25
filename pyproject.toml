@@ -59,4 +59,4 @@ testpaths = ["tests"]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
 addopts = "-q --strict-markers"
-markers = ["weights: needs the trained 3.4M-parameter checkpoint from gpt-from-scratch-toolcalling"]
+markers = ["weights: needs the trained 3.4M-parameter checkpoint from pytorch-gpt-tool-calling"]
