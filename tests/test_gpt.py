@@ -96,7 +96,7 @@ def test_same_logits_as_the_original_repository(monkeypatch: pytest.MonkeyPatch)
     """The reference used everywhere else must itself be the original model."""
     source = SIBLING.parent / "src"
     if not source.exists():
-        pytest.skip("gpt-from-scratch-toolcalling is not next to this repository")
+        pytest.skip("pytorch-gpt-tool-calling is not next to this repository")
     monkeypatch.syspath_prepend(str(source))
     from scratchgpt.train.checkpoint import load_model
 

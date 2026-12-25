@@ -1,6 +1,6 @@
 """Byte-level byte-pair-encoding tokenizer.
 
-Copied from gpt-from-scratch-toolcalling (same author, MIT) without the training code.
+Copied from pytorch-gpt-tool-calling (same author, MIT) without the training code.
 The merges in `assets/tokenizer.json` were learned there from a TinyStories slice and
 synthetic tool calls. Any Unicode text round-trips, because every byte is a token.
 """

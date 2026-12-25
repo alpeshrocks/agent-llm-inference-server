@@ -4,7 +4,8 @@ import codecs
 import json
 import time
 import uuid
-from collections.abc import AsyncGenerator, AsyncIterator, Sequence
+from collections import deque
+from collections.abc import AsyncGenerator, AsyncIterator, Callable, Sequence
 from contextlib import aclosing, asynccontextmanager
 from dataclasses import asdict
 from pathlib import Path
@@ -19,16 +20,45 @@ from agentserve.chat import ChatFormat
 from agentserve.config import EngineConfig
 from agentserve.engine import RejectedError
 from agentserve.live import EngineDownError, LiveEngine
+from agentserve.metrics import quantile
 from agentserve.request import Job, Request
 from agentserve.schemas import ChatRequest, parse_call
 from agentserve.tokenizer import BPETokenizer
 
 DEFAULT_REPLY = 64
+LATENCY_WINDOW = 256
+
+
+def _summarize_latency(ttft: deque[float], tpot: deque[float]) -> dict[str, Any] | None:
+    if not ttft:
+        return None
+    return {
+        "samples": len(ttft),
+        "ttft_p50": round(quantile(list(ttft), 0.5), 3),
+        "ttft_p95": round(quantile(list(ttft), 0.95), 3),
+        "tpot_p50": round(quantile(list(tpot), 0.5), 3) if tpot else None,
+        "tpot_p95": round(quantile(list(tpot), 0.95), 3) if tpot else None,
+    }
 
 
 def create_app(backend: Backend, config: EngineConfig, log_path: Path | None = None) -> FastAPI:
     chat = ChatFormat(BPETokenizer.load())
     live = LiveEngine(backend, config, log_path)
+    ttft_samples: deque[float] = deque(maxlen=LATENCY_WINDOW)
+    tpot_samples: deque[float] = deque(maxlen=LATENCY_WINDOW)
+
+    def record_latency(job: Job) -> None:
+        if (
+            job.finish_reason == "cancelled"
+            or job.first_token_at is None
+            or job.finished_at is None
+        ):
+            return
+        ttft_samples.append(max(0.0, job.first_token_at - job.arrived))
+        if len(job.output) > 1:
+            tpot_samples.append(
+                max(0.0, (job.finished_at - job.first_token_at) / (len(job.output) - 1))
+            )
 
     @asynccontextmanager
     async def lifespan(_: FastAPI) -> AsyncIterator[None]:
@@ -69,6 +99,11 @@ def create_app(backend: Backend, config: EngineConfig, log_path: Path | None = N
             "running": len(engine.running),
             "blocks": {"in_use": pool.in_use, "idle": pool.idle, "free": pool.free},
             "bytes_per_block": backend.bytes_per_block(),
+            "kv_quant_mode": getattr(backend, "kv_quant_mode", "fp16"),
+            "kv_bits": getattr(backend, "kv_bits", 16),
+            "prompt_tokens_total": engine.counters.prompt_tokens,
+            "decode_tokens_total": engine.counters.decoded,
+            "latency_ms": _summarize_latency(ttft_samples, tpot_samples),
         }
 
     @app.post("/v1/chat/completions")
@@ -88,7 +123,7 @@ def create_app(backend: Backend, config: EngineConfig, log_path: Path | None = N
         )
         updates = live.stream(request)
         first = await anext(updates)  # a rejected request raises here, before any output
-        reply = _Reply(body, backend.name, chat, request.id)
+        reply = _Reply(body, backend.name, chat, request.id, on_finish=record_latency)
         if body.stream:
             events = reply.events(first, updates)
             return StreamingResponse(events, media_type="text/event-stream")
@@ -96,6 +131,7 @@ def create_app(backend: Backend, config: EngineConfig, log_path: Path | None = N
             if await http.is_disconnected():
                 await updates.aclose()
                 break
+        record_latency(first[1])
         return reply.whole(first[1])
 
     return app
@@ -104,10 +140,18 @@ def create_app(backend: Backend, config: EngineConfig, log_path: Path | None = N
 class _Reply:
     """Formats one finished or streaming answer."""
 
-    def __init__(self, body: ChatRequest, model: str, chat: ChatFormat, name: str) -> None:
+    def __init__(
+        self,
+        body: ChatRequest,
+        model: str,
+        chat: ChatFormat,
+        name: str,
+        on_finish: Callable[[Job], None] | None = None,
+    ) -> None:
         self.body = body
         self.chat = chat
         self.base = {"id": name, "created": int(time.time()), "model": model}
+        self.on_finish = on_finish
 
     def _message(self, job: Job) -> tuple[dict[str, Any], str]:
         tokens = [token for token in job.output if token not in job.request.stop_ids]
@@ -165,6 +209,8 @@ class _Reply:
                 if text:
                     yield self._chunk({"content": text})
             token, job = await anext(rest)
+        if self.on_finish is not None:
+            self.on_finish(job)
         message, reason = self._message(job)
         tail: dict[str, Any] = {}
         if calling:

@@ -1,4 +1,4 @@
-# agent-serve
+# agent-llm-inference-server
 
 A small inference server, written to be read, that measures how batching, prefix reuse and cache holding behave when the users are agents instead of people.
 
@@ -76,7 +76,7 @@ curl http://127.0.0.1:8755/v1/chat/completions -H 'Content-Type: application/jso
 }'
 ```
 
-The model is a 3.4M-parameter GPT that I trained from scratch in [gpt-from-scratch-toolcalling](https://github.com/alpeshrocks/gpt-from-scratch-toolcalling). Its weights are not in this repository. The server looks for them in `../gpt-from-scratch-toolcalling/runs` or at `AGENT_SERVE_WEIGHTS`. Without them it starts with a fake model, which is enough for the demo, the tests and every simulated result.
+The model is a 3.4M-parameter GPT that I trained from scratch in [pytorch-gpt-tool-calling](https://github.com/alpeshrocks/pytorch-gpt-tool-calling). Its weights are not in this repository. The server looks for them in `../pytorch-gpt-tool-calling/runs` or at `AGENT_SERVE_WEIGHTS`. Without them it starts with a fake model, which is enough for the demo, the tests and every simulated result.
 
 To serve a larger local model, see [docs/ADDING_A_MODEL.md](docs/ADDING_A_MODEL.md).
 
@@ -110,7 +110,7 @@ The core is [engine.py](src/agentserve/engine.py), [radix.py](src/agentserve/rad
 - Property tests send random mixes of requests through every policy with random memory and batch sizes. Each reply must equal the reply of a request that runs alone with no cache, and after every pass the tests check who owns each block.
 - The fake model notices mistakes. It stores token ids where a real model stores keys and values, and its next token is a checksum of what it reads back, so a wrong or overwritten block changes the reply.
 - [scripts/planted_bugs.py](scripts/planted_bugs.py) puts nine typical mistakes into the scheduler, one at a time. The tests caught all nine.
-- The network code gives the same logits as gpt-from-scratch-toolcalling, up to rounding. This test and three others need the trained weights and are skipped without them.
+- The network code gives the same logits as pytorch-gpt-tool-calling, up to rounding. This test and three others need the trained weights and are skipped without them.
 - The real model and the fake model gave identical counts in all 12 comparisons, which is why the large sweeps can use the fake one.
 
 The tokens are the same, but the bits are not. A prompt computed through the cache differs from the plain pass by up to 0.000016 in its logits, and the cache is not the reason. PyTorch uses different code for a matrix with one or a few rows than for a larger one, so the additions happen in another order. A single matrix product with random numbers and no model shows the same effect. In 160 test prompts the best token led the second by at least 0.0018, about a hundred times more than the difference. A closer tie could still flip a token, so equal replies are very likely here but not guaranteed.
@@ -139,7 +139,7 @@ How the numbers were made:
 - Sarathi-Serve (Agrawal et al., 2024, [paper](https://arxiv.org/abs/2403.02310)): cutting prompts into chunks so that replies do not stall.
 - InferCept (Abhyankar et al., 2024, [paper](https://arxiv.org/abs/2402.01869)) and Continuum (Li et al., 2025, [paper](https://arxiv.org/abs/2511.02230)): keeping an agent's cache during tool calls. Holding with a time limit is Continuum's idea, at a much larger scale.
 - [mini-llm-engine](https://github.com/Hunaid98/mini-llm-engine) by Hunaid98: a small engine for Apple Silicon that covers batching, paging and prefix caching with a 1B model. It is a better place to learn about speed. No code was taken from it.
-- gpt-from-scratch-toolcalling (same author, MIT): the model, its tokenizer code and the learned merges. The merges come from a TinyStories slice (Eldan and Li, 2023, CDLA-Sharing-1.0) and synthetic tool calls.
+- pytorch-gpt-tool-calling (same author, MIT): the model, its tokenizer code and the learned merges. The merges come from a TinyStories slice (Eldan and Li, 2023, CDLA-Sharing-1.0) and synthetic tool calls.
 - coding-agent-from-scratch (same author, MIT): the recorded runs behind the replay. Only lengths and tool times were kept.
 
 What is new here is small: these known ideas, measured one at a time on agent traffic, with the cost to other users shown next to the gain.
